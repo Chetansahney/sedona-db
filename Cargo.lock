@@ -4077,12 +4077,21 @@ checksum = "f9fbbcab51052fe104eb5e5d351cf728d30a5be1fe14d9be8a3b097481fb97de"
 
 [[package]]
 name = "libmimalloc-sys"
-version = "0.1.44"
+version = "0.1.15"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "667f4fec20f29dfc6bc7357c582d91796c169ad7e2fce709468aefeb2c099870"
+checksum = "a27252ec1d0c4e0dd6142cbc572da50b363ab56fc334f7aa8fadf295b2e24e74"
+dependencies = [
+ "cmake",
+]
+
+[[package]]
+name = "libmimalloc-sys"
+version = "3.7.3"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "0c332fe7553efa50a4235f786c4d1c4f84c7d22ad125e0d5eeaaaf2bea28bbd2"
 dependencies = [
  "cc",
- "libc",
+ "rustversion",
 ]
 
 [[package]]
@@ -4256,11 +4265,12 @@ checksum = "88904434abc2901f197fe8cc55f0445e7ded921dba5911dad2e2b39b48e663c4"
 
 [[package]]
 name = "mimalloc"
-version = "0.1.48"
+version = "3.7.3"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "e1ee66a4b64c74f4ef288bcbb9192ad9c3feaad75193129ac8509af543894fd8"
+checksum = "e946aba5f3f43cc5637f603fb533f7506a17908d3a0a23a9c034892fb6602217"
 dependencies = [
- "libmimalloc-sys",
+ "libmimalloc-sys 3.7.3",
+ "rustversion",
 ]
 
 [[package]]
@@ -5795,7 +5805,7 @@ dependencies = [
  "datafusion-common",
  "env_logger",
  "futures",
- "libmimalloc-sys",
+ "libmimalloc-sys 0.1.15",
  "mimalloc",
  "rustyline",
  "sedona",
@@ -6513,7 +6523,7 @@ dependencies = [
  "datafusion-expr",
  "datafusion-ffi",
  "futures",
- "libmimalloc-sys",
+ "libmimalloc-sys 0.1.15",
  "mimalloc",
  "pyo3",
  "sedona",
